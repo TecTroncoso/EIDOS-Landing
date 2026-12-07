@@ -1,0 +1,21 @@
+# Entornos virtuales y dependencias locales
+venv/
+.venv/
+
+# Configuración local del editor
+.vscode/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Archivos temporales y cachés
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
